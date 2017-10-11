@@ -9,7 +9,7 @@ Use any of the built in easing functions for quickly adding some smoothness to y
 ```csharp
 var value = 100;
 var percentComplete = 0.5; //A float from 0-1
-var easedPercent = Easing.Ease(EasingFunction.CubicInOut, value); 
+var easedPercent = Easing.Ease(EasingFunction.CubicInOut, percentComplete); 
 value = value * easedPercent;
 
 //Alternate method not using enum.
