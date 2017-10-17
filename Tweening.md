@@ -22,7 +22,7 @@ To tween a single value of a single object use `Tweening.Tween()`
 Tweening.Tween(player, "position", new Vector2(150, 150), 1500, Easing.Cubic.InOut, LerpFunctions.Vector2);
 ```
 
-Here we decided to tween an object called `player` and it's property called `position`. We set it to tween to `new Vector2(150, 150)` over `1500` milliseconds or 1.5 seconds. We then specified an [easing function](Easing.md) and [LerpFunction](#lerp-functions).
+Here we decided to tween an object called `player` and it's property called `position`. We set it to tween to `new Vector2(150, 150)` over `1500` milliseconds or 1.5 seconds. We then specified an [easing function](Easing) and [LerpFunction](#lerp-functions).
 
 This tween till begin immediately and once finished it will destroy itself.
 
@@ -66,7 +66,7 @@ Both methods are good choices, with the reflection method being easier to use wh
 
 ###### Frames
 
-A timeline is made up of multiple *frames*. Each frame describes what the value should be at a specific moment in time. The timeline will then interpolate the value between each frame according to the specified *[easing function](Easing.md)*\*
+A timeline is made up of multiple *frames*. Each frame describes what the value should be at a specific moment in time. The timeline will then interpolate the value between each frame according to the specified *[easing function](Easing)*\*
 
 For example setting frame 0 to a float value of 111 and setting frame 1000 to a float value of 222 will result in 111 quickly interpolating to 222 over a one second period of time.
 
