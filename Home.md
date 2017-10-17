@@ -28,7 +28,7 @@ The primary goal with Pleasing was to make a simple, but extensive tweening impl
 
 ## Learn
 
-### [Easing](Easing.md)
+### [Easing](Easing)
 
-### [Tweening](Tweening.md)
+### [Tweening](Tweening)
 
