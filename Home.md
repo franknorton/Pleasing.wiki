@@ -1,4 +1,4 @@
-**Pleasing** aims to be an easy-to-use easing and tweening library for use with Monogame.
+**Pleasing** aims to be an easy-to-use *easing* and *tweening* library for use with Monogame.
 
 
 
@@ -17,20 +17,18 @@ The majority of games and motion graphics require smooth interpolation of values
 The primary goal with Pleasing was to make a simple, but extensive tweening implementation for Monogame. Some key features are as follows:
 
 * Fire-and-forget
-
 * Stop/Start/Pause/Resume controls
-
 * Looping
-
 * Compatible with any object and datatype
-
 * Pre-made easing functions for quick use
-
 * Custom easing via cubic Bezier curves
-
 * A tween timeline for choreographing multiple tweens
 
-  ​
 
-## Examples
-*Coming Soon*
+
+## Learn
+
+### [Easing](Easing.md)
+
+### [Tweening](Tweening.md)
+

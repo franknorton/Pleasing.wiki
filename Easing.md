@@ -1,4 +1,4 @@
-## Easing
+# Easing
 
 Easing is at the core of tweening and motion graphics / animation in general. Pleasing includes a single file easing class that handles basic easing curves as well as custom cubic Bezier curves.
 
