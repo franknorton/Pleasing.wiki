@@ -3,7 +3,7 @@ Tweening is the concept of taking two values and animating the change from one t
 
 Tweening is primarily accessed through the static class `Tweening` .
 
-### Basics
+## Basics
 
 Tweening must be updated every frame, simply call `Tweening.Update()` in your game's update loop and pass in the `GameTime`.
 
@@ -14,7 +14,7 @@ public void Update(GameTime gameTime)
 }
 ```
 
-##### One-off tweens
+### One-off tweens
 
 To tween a single value of a single object use `Tweening.Tween()`
 
@@ -26,7 +26,7 @@ Here we decided to tween an object called `player` and it's property called `pos
 
 This tween till begin immediately and once finished it will destroy itself.
 
-##### Tween Timeline
+### Tween Timeline
 
 The suggested approach to tweening is to create a tween timeline. 
 
@@ -64,7 +64,10 @@ There are two method to adding properties to a timeline.
 
 Both methods are good choices, with the reflection method being easier to use while the setter method allows setting more nested properties. 
 
-###### Frames
+***
+
+
+#### Frames
 
 A timeline is made up of multiple *frames*. Each frame describes what the value should be at a specific moment in time. The timeline will then interpolate the value between each frame according to the specified *[easing function](Easing)*\*
 
@@ -72,7 +75,9 @@ For example setting frame 0 to a float value of 111 and setting frame 1000 to a 
 
 \**See the easing page of the wiki for more information on easing functions*. 
 
-###### Property Types
+***
+
+#### Property Types
 
 Pleasing has built in support for many common types: float, Vector2, Color, etc. However, sometimes you may want to tween a custom type of your own. To accomplish this use the generic `AddProperty()` method and pass in a custom [LerpFunction](#lerp-functions) that describes how to tween from one state to another.
 
